@@ -1,7 +1,7 @@
 'use strict';
 
-function trayCount(itemCount) {
-  return Math.ceil(itemCount / 8);
+function trayCount(itemCount, traySize = 8) {
+  return Math.ceil(itemCount / traySize);
 }
 
 module.exports = { trayCount };
